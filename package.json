@@ -11,7 +11,7 @@
   "dependencies": {
     "@sentry/nextjs": "^10.75.2",
     "gray-matter": "^4.0.3",
-    "next": "^16.2.11",
+    "next": "^16.4.5",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
     "remark": "^15.0.1",
@@ -24,13 +24,19 @@
     "typescript": "^6.0.3"
   },
   "overrides": {
-    "postcss": "8.5.12",
+    "postcss": "8.5.23",
     "@opentelemetry/core": "^2.8.0",
     "next": {
-      "sharp": "0.35.0"
+      "sharp": "0.35.5"
     },
     "@sentry/bundler-plugin-core": {
       "glob": "14.0.6"
+    },
+    "@babel/core": {
+      "semver": "6.3.2"
+    },
+    "@babel/helper-compilation-targets": {
+      "semver": "6.3.2"
     }
   }
 }
